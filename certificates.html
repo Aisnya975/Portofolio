@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AsyZZra- Certificates</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-black text-white">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-black/80 backdrop-blur-md border-b border-gray-800">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="text-2xl font-bold bg-gradient-to-r from-blue-500 to-purple-600 bg-clip-text text-transparent">
+                    AsyZZra
+                </a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="nav-link active">Home Page</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="projects.html" class="nav-link">Projects</a>
+                    <a href="certificates.html" class="nav-link">certificates</a>
+                    <a href="contact.html" class="nav-link">contact</a>
+                </div>
+                <button id="menuBtn" class="md:hidden">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden bg-black/95 backdrop-blur-lg">
+            <div class="container mx-auto px-6 py-4 flex flex-col space-y-4">
+                <a href="index.html" class="nav-link-mobile">Home Page</a>
+                <a href="about.html" class="nav-link-mobile">About</a>
+                <a href="projects.html" class="nav-link-mobile">projects</a>
+                <a href="certificates.html" class="nav-link-mobile">certificates</a>
+                <a href="contact.html" class="nav-link-mobile">contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Certificates Hero -->
+    <section class="pt-32 pb-12 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-blue-900/20 via-purple-900/20 to-pink-900/20"></div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center mb-12">
+                <h1 class="text-5xl md:text-6xl font-bold mb-4">
+                    Certificate & <span class="bg-gradient-to-r from-blue-500 to-purple-600 bg-clip-text text-transparent">Award</span>
+                </h1>
+                <p class="text-xl text-gray-400">Achievements and professional certifications that have been achieved</p>
+            </div>
+        </div>
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+    </section>
+
+    <!-- Certificates Grid -->
+    <section class="pb-20">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Certificate 1 -->
+                <div class="certificate-card">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
+                            <i class="fas fa-award text-2xl"></i>
+                        </div>
+                        <span class="px-3 py-1 bg-blue-500/20 text-blue-500 text-xs rounded-full">2025</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Intro to software Engineering</h3>
+                    <p class="text-gray-400 text-sm mb-3">RevoU</p>
+                    <p class="text-gray-500 text-sm mb-4">
+                        Has been awarded a certificate of attendance for the Intro to Software Engineering 
+                        a 1-week certified online course offered by RevoU.
+                    </p>
+                    <div class="flex items-center justify-between pt-4 border-t border-gray-800">
+                        <span class="text-xs text-gray-500">ID: CCSE040825-01-1-00127</span>
+                        <a href="https://drive.google.com/file/d/1ZuUG36nKkH-afmJzVUHfkkhP5QnXGoBM/view?usp=sharing" class="text-blue-500 hover:text-blue-400 text-sm font-semibold flex items-center gap-1">
+                            View <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Certificate 2 -->
+                <div class="certificate-card">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-purple-500 to-pink-600 flex items-center justify-center">
+                            <i class="fas fa-certificate text-2xl"></i>
+                        </div>
+                        <span class="px-3 py-1 bg-purple-500/20 text-purple-500 text-xs rounded-full">2025</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Prompt Engineering untuk Software Developer</h3>
+                    <p class="text-gray-400 text-sm mb-3">Dicoding Indonesia</p>
+                    <p class="text-gray-500 text-sm mb-4">
+                        Certification for software developers who have completed studying prompt engineering at dicoding indonesia.
+                    </p>
+                    <div class="flex items-center justify-between pt-4 border-t border-gray-800">
+                        <span class="text-xs text-gray-500">ID: EYX4KKDW5PDL</span>
+                        <a href="https://www.dicoding.com/certificates/EYX4KKDW5PDL" class="text-purple-500 hover:text-purple-400 text-sm font-semibold flex items-center gap-1">
+                            View <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Certificate 3 -->
+                <div class="certificate-card">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-green-500 to-cyan-600 flex items-center justify-center">
+                            <i class="fas fa-trophy text-2xl"></i>
+                        </div>
+                        <span class="px-3 py-1 bg-green-500/20 text-green-500 text-xs rounded-full">2025</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Gemini Certified University Student</h3>
+                    <p class="text-gray-400 text-sm mb-3">Google for Education</p>
+                    <p class="text-gray-500 text-sm mb-4">
+                        This Certificate for having demonstrated the knowledge, skills,and basic competencies needed to ude Google AI.
+                    </p>
+                    <div class="flex items-center justify-between pt-4 border-t border-gray-800">
+                        <span class="text-xs text-gray-500">ID: 162961083</span>
+                        <a href="https://edu.google.accredible.com/cccd9363-7950-4ea0-90c2-c63e61403762" class="text-green-500 hover:text-green-400 text-sm font-semibold flex items-center gap-1">
+                            View <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Certificate 4 -->
+                <div class="certificate-card">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-yellow-500 to-orange-600 flex items-center justify-center">
+                            <i class="fas fa-star text-2xl"></i>
+                        </div>
+                        <span class="px-3 py-1 bg-yellow-500/20 text-yellow-500 text-xs rounded-full">2023</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">AI Mini Bootcamp with FrOG (Friends of Google)</h3>
+                    <p class="text-gray-400 text-sm mb-3">Google AI</p>
+                    <p class="text-gray-500 text-sm mb-4">
+                        For attending and participating in the "GSA AI Mini Bootcamp with Friends of Google"
+                    </p>
+                    <div class="flex items-center justify-between pt-4 border-t border-gray-800">
+                        <span class="text-xs text-gray-500">ID: GoogleAI-AI-2025-10</span>
+                        <a href="https://drive.google.com/file/d/17SW223UeLaoJrwGJFe3b9l9CNJOrjuEA/view?usp=sharing&usp=embed_facebook" class="text-yellow-500 hover:text-yellow-400 text-sm font-semibold flex items-center gap-1">
+                            Lihat <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Certificate 5 -->
+                <div class="certificate-card">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-red-500 to-pink-600 flex items-center justify-center">
+                            <i class="fas fa-medal text-2xl"></i>
+                        </div>
+                        <span class="px-3 py-1 bg-red-500/20 text-red-500 text-xs rounded-full">2023</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Machine Learning Beginner</h3>
+                    <p class="text-gray-400 text-sm mb-3">Dicoding</p>
+                    <p class="text-gray-500 text-sm mb-4">
+                        Build Gen AI App  With Microsoft Azure
+                    </p>
+                    <div class="flex items-center justify-between pt-4 border-t border-gray-800">
+                        <span class="text-xs text-gray-500">ID: 0LZ0Y243NX65</span>
+                        <a href="https://www.dicoding.com/certificates/0LZ0Y243NX65" class="text-red-500 hover:text-red-400 text-sm font-semibold flex items-center gap-1">
+                            View <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Certificate 6 -->
+                <div class="certificate-card">
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center">
+                            <i class="fas fa-graduation-cap text-2xl"></i>
+                        </div>
+                        <span class="px-3 py-1 bg-indigo-500/20 text-indigo-500 text-xs rounded-full">2025</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Python Program</h3>
+                    <p class="text-gray-400 text-sm mb-3">Dicoding</p>
+                    <p class="text-gray-500 text-sm mb-4">
+                        Start program with python.
+                    </p>
+                    <div class="flex items-center justify-between pt-4 border-t border-gray-800">
+                        <span class="text-xs text-gray-500">ID: MEPJOL62LZ3V</span>
+                        <a href="https://www.dicoding.com/certificates/MEPJOL62LZ3V" class="text-indigo-500 hover:text-indigo-400 text-sm font-semibold flex items-center gap-1">
+                            View <i class="fas fa-external-link-alt text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievement Stats -->
+    <section class="py-20 bg-gray-900/50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">
+                Achievement <span class="bg-gradient-to-r from-blue-500 to-purple-600 bg-clip-text text-transparent">Others</span>
+            </h2>
+            <div class="grid md:grid-cols-4 gap-8 max-w-5xl mx-auto">
+                <div class="text-center">
+                    <div class="w-20 h-20 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
+                        <i class="fas fa-book text-3xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-2">10+</h3>
+                    <p class="text-gray-400">Online Cource</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-20 h-20 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-purple-500 to-pink-600 flex items-center justify-center">
+                        <i class="fas fa-award text-3xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-2">17+</h3>
+                    <p class="text-gray-400">Sertification</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-20 h-20 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-green-500 to-cyan-600 flex items-center justify-center">
+                        <i class="fas fa-users text-3xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-2">10+</h3>
+                    <p class="text-gray-400">Workshop</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-20 h-20 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-yellow-500 to-orange-600 flex items-center justify-center">
+                        <i class="fas fa-trophy text-3xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-2">2+</h3>
+                    <p class="text-gray-400">Achievement</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-gray-800 py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-gray-400">&copy; Aisyah Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

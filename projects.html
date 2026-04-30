@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - AsyZZra</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* Tambahan style khusus untuk grid project agar tetap rapi */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        .project-card {
+            background: #0f0f0f;
+            border: 1px solid #222;
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            display: flex;
+            flex-direction: column;
+        }
+        .project-card:hover {
+            transform: translateY(-10px);
+            border-color: #3b82f6;
+            box-shadow: 0 10px 30px -15px rgba(59, 130, 246, 0.5);
+        }
+        .card-image {
+            height: 160px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+        }
+        /* Gradients untuk Ikon */
+        .img-cyan { background: linear-gradient(135deg, #06b6d4, #0891b2); }
+        .img-red { background: linear-gradient(135deg, #ef4444, #b91c1c); }
+        .img-purple { background: linear-gradient(135deg, #a855f7, #7e22ce); }
+        .img-yellow { background: linear-gradient(135deg, #eab308, #ca8a04); }
+        .img-pink { background: linear-gradient(135deg, #ec4899, #db2777); }
+        .img-green { background: linear-gradient(135deg, #22c55e, #16a34a); }
+        
+        .filter-btn { @apply px-5 py-2 rounded-full border border-gray-700 transition-all text-sm; }
+        .filter-btn.active { @apply bg-blue-600 border-blue-600 text-white; }
+    </style>
+</head>
+<body class="bg-black text-white">
+
+    <nav class="fixed w-full z-50 bg-black/80 backdrop-blur-md border-b border-gray-800">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="text-2xl font-bold bg-gradient-to-r from-blue-500 to-purple-600 bg-clip-text text-transparent">
+                    AsyZZra
+                </a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="nav-link">Home Page</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="projects.html" class="nav-link active">Projects</a>
+                    <a href="certificates.html" class="nav-link">Certificates</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </div>
+                <button id="menuBtn" class="md:hidden">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden bg-black/95 backdrop-blur-lg border-b border-gray-800">
+            <div class="container mx-auto px-6 py-4 flex flex-col space-y-4">
+                <a href="index.html" class="nav-link-mobile">Home Page</a>
+                <a href="about.html" class="nav-link-mobile">About</a>
+                <a href="projects.html" class="nav-link-mobile active">Projects</a>
+                <a href="certificates.html" class="nav-link-mobile">Certificates</a>
+                <a href="contact.html" class="nav-link-mobile">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-32 pb-20 min-h-screen">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h1 class="text-5xl md:text-6xl font-bold mb-4">
+                    My <span class="bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">Projects</span>
+                </h1>
+                <p class="text-gray-400 max-w-2xl mx-auto">A collection of web development and creative design work that I have completed.</p>
+                
+                <div class="flex flex-wrap justify-center gap-3 mt-10">
+                    <button class="filter-btn active bg-blue-600 text-white px-6 py-2 rounded-full" data-filter="all">All</button>
+                    <button class="filter-btn border border-gray-700 px-6 py-2 rounded-full hover:border-blue-500 transition" data-filter="web">Web Dev</button>
+                    <button class="filter-btn border border-gray-700 px-6 py-2 rounded-full hover:border-blue-500 transition" data-filter="design">Design</button>
+                </div>
+            </div>
+
+
+               <div class="projects-grid" id="projectsGrid">
+    <div class="project-card" data-category="web">
+        <div class="card-image overflow-hidden bg-gray-900">
+            <img src="link_gambar_kamu.jpg" alt="Flow State Mixer" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110" onerror="this.parentElement.innerHTML='<i class=\'fas fa-sliders-h text-cyan-400\'></i>';">
+        </div>
+        <div class="p-6 flex-grow">
+            <span class="text-[10px] uppercase font-bold px-2 py-1 rounded bg-blue-900/50 text-blue-400">Web</span>
+            <h3 class="text-xl font-bold mt-2">Flow State Mixer</h3>
+            <p class="text-gray-400 text-sm mt-2">Ambient sound mixer to help focus on studying with lo-fi audio and nature sounds.</p>
+            <div class="flex flex-wrap gap-2 mt-4"><span class="bg-gray-800 text-[11px] px-2 py-1 rounded">Web Audio API</span></div>
+        </div>
+        <div class="p-6 pt-0 flex gap-3">
+            <a href="https://github.com/Aisnya975/Flow_state_mixer.git" class="flex-1 text-center bg-blue-600 py-2 rounded-lg text-xs font-bold hover:bg-blue-700 transition">Demo</a>
+            <a href="https://github.com/Aisnya975/Flow_state_mixer" class="flex-1 text-center border border-gray-700 py-2 rounded-lg text-xs font-bold hover:bg-gray-800 transition text-gray-300">Code</a>
+        </div>
+    </div>
+
+    <div class="project-card" data-category="web">
+        <div class="card-image overflow-hidden bg-gray-900">
+            <img src="link_gambar_kamu.jpg" alt="The Burn Box" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110" onerror="this.parentElement.innerHTML='<i class=\'fas fa-fire text-red-400\'></i>';">
+        </div>
+        <div class="p-6 flex-grow">
+            <span class="text-[10px] uppercase font-bold px-2 py-1 rounded bg-red-900/50 text-red-400">Interactive</span>
+            <h3 class="text-xl font-bold mt-2">The Burn Box</h3>
+            <p class="text-gray-400 text-sm mt-2">Type your worries and watch them burn animatedly. Very cathartic.</p>
+            <div class="flex flex-wrap gap-2 mt-4"><span class="bg-gray-800 text-[11px] px-2 py-1 rounded">CSS Anim</span></div>
+        </div>
+        <div class="p-6 pt-0 flex gap-3">
+            <a href="https://aisnya975.github.io/TheBurnBox/" class="flex-1 text-center bg-red-600 py-2 rounded-lg text-xs font-bold hover:bg-red-700 transition">Demo</a>
+            <a href="https://github.com/Aisnya975/TheBurnBox" class="flex-1 text-center border border-gray-700 py-2 rounded-lg text-xs font-bold hover:bg-gray-800 transition text-gray-300">Code</a>
+        </div>
+    </div>
+
+    <div class="project-card" data-category="web">
+        <div class="card-image overflow-hidden bg-gray-900">
+            <img src="link_gambar_kamu.jpg" alt="To-Do List" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110" onerror="this.parentElement.innerHTML='<i class=\'fas fa-check-circle text-purple-400\'></i>';">
+        </div>
+        <div class="p-6 flex-grow">
+            <span class="text-[10px] uppercase font-bold px-2 py-1 rounded bg-purple-900/50 text-purple-400">Productivity</span>
+            <h3 class="text-xl font-bold mt-2">To-Do List App</h3>
+            <p class="text-gray-400 text-sm mt-2">Task manager with priority system and local storage.</p>
+            <div class="flex flex-wrap gap-2 mt-4"><span class="bg-gray-800 text-[11px] px-2 py-1 rounded">Vanilla JS</span></div>
+        </div>
+        <div class="p-6 pt-0 flex gap-3">
+            <a href="https://revou-coding-camp.github.io/codingcamp-04-aug-25-Aisnya975/" class="flex-1 text-center bg-purple-600 py-2 rounded-lg text-xs font-bold hover:bg-purple-700 transition">Demo</a>
+            <a href="https://github.com/Revou-Coding-Camp/codingcamp-04-aug-25-Aisnya975" class="flex-1 text-center border border-gray-700 py-2 rounded-lg text-xs font-bold hover:bg-gray-800 transition text-gray-300">Code</a>
+        </div>
+    </div>
+
+    <div class="project-card" data-category="web">
+        <div class="card-image overflow-hidden bg-gray-900">
+            <img src="link_gambar_kamu.jpg" alt="Heart Counseling" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110" onerror="this.parentElement.innerHTML='<i class=\'fas fa-heart text-pink-400\'></i>';">
+        </div>
+        <div class="p-6 flex-grow">
+            <span class="text-[10px] uppercase font-bold px-2 py-1 rounded bg-pink-900/50 text-pink-400">Health</span>
+            <h3 class="text-xl font-bold mt-2">Heart Counseling</h3>
+            <p class="text-gray-400 text-sm mt-2">Mental health counseling platform with anonymous chat features.</p>
+            <div class="flex flex-wrap gap-2 mt-4"><span class="bg-gray-800 text-[11px] px-2 py-1 rounded">PHP / MySQL</span></div>
+        </div>
+        <div class="p-6 pt-0 flex gap-3">
+            <a href="https://github.com/Aisnya975/konselinghati" class="flex-1 text-center bg-pink-600 py-2 rounded-lg text-xs font-bold hover:bg-pink-700 transition">Demo</a>
+            <a href="https://github.com/Aisnya975/konselinghati" class="flex-1 text-center border border-gray-700 py-2 rounded-lg text-xs font-bold hover:bg-gray-800 transition text-gray-300">Code</a>
+        </div>
+    </div>
+
+    <div class="project-card" data-category="design">
+        <div class="card-image overflow-hidden bg-gray-900">
+            <img src="link_gambar_kamu.jpg" alt="BEM Design" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110" onerror="this.parentElement.innerHTML='<i class=\'fab fa-instagram text-indigo-400\'></i>';">
+        </div>
+        <div class="p-6 flex-grow">
+            <span class="text-[10px] uppercase font-bold px-2 py-1 rounded bg-indigo-900/50 text-indigo-400">Social Media</span>
+            <h3 class="text-xl font-bold mt-2">BEM FT UNIB Design</h3>
+            <p class="text-gray-400 text-sm mt-2">Brand identity design system for student organization Instagram feed.</p>
+            <div class="flex flex-wrap gap-2 mt-4"><span class="bg-gray-800 text-[11px] px-2 py-1 rounded">Canva</span></div>
+        </div>
+        <div class="p-6 pt-0 flex gap-3">
+            <a href="https://www.canva.com/folder/FAHEUKpU49g" class="flex-1 text-center bg-indigo-600 py-2 rounded-lg text-xs font-bold hover:bg-indigo-700 transition">View</a>
+            <a href="https://www.canva.com/folder/FAHEUKpU49g" class="flex-1 text-center border border-gray-700 py-2 rounded-lg text-xs font-bold hover:bg-gray-800 transition text-gray-300">Details</a>
+        </div>
+    </div>
+
+    <div class="project-card" data-category="design">
+        <div class="card-image overflow-hidden bg-gray-900">
+            <img src="link_gambar_kamu.jpg" alt="Donut UI" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110" onerror="this.parentElement.innerHTML='<i class=\'fas fa-cookie-bite text-yellow-400\'></i>';">
+        </div>
+        <div class="p-6 flex-grow">
+            <span class="text-[10px] uppercase font-bold px-2 py-1 rounded bg-orange-900/50 text-orange-400">UI/UX</span>
+            <h3 class="text-xl font-bold mt-2">Donut Recipe UI</h3>
+            <p class="text-gray-400 text-sm mt-2">A cheerful mobile app interface design for donut lovers.</p>
+            <div class="flex flex-wrap gap-2 mt-4"><span class="bg-gray-800 text-[11px] px-2 py-1 rounded">Figma</span></div>
+        </div>
+        <div class="p-6 pt-0 flex gap-3">
+            <a href="https://www.figma.com/design/2PrLC0jFd8Ke0eEW0Mp1e0/Untitled?m=auto&t=vS3BG1hW5fKiAZc2-6" class="flex-1 text-center bg-yellow-600 py-2 rounded-lg text-xs font-bold hover:bg-yellow-700 transition">Figma</a>
+            <a href="https://www.figma.com/design/2PrLC0jFd8Ke0eEW0Mp1e0/Untitled?m=auto&t=vS3BG1hW5fKiAZc2-6" class="flex-1 text-center border border-gray-700 py-2 rounded-lg text-xs font-bold hover:bg-gray-800 transition text-gray-300">Details</a>
+        </div>
+    </div>
+
+    <div class="project-card" data-category="design">
+        <div class="card-image overflow-hidden bg-gray-900">
+            <img src="link_gambar_kamu.jpg" alt="Cashora UI" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110" onerror="this.parentElement.innerHTML='<i class=\'fas fa-wallet text-green-400\'></i>';">
+        </div>
+        <div class="p-6 flex-grow">
+            <span class="text-[10px] uppercase font-bold px-2 py-1 rounded bg-green-900/50 text-green-400">Finance</span>
+            <h3 class="text-xl font-bold mt-2">Cashora Finance UI</h3>
+            <p class="text-gray-400 text-sm mt-2">Office financial management dashboard with clean data visualization.</p>
+            <div class="flex flex-wrap gap-2 mt-4"><span class="bg-gray-800 text-[11px] px-2 py-1 rounded">Figma</span></div>
+        </div>
+        <div class="p-6 pt-0 flex gap-3">
+            <a href="https://www.figma.com/design/xE1gFGZwygv50vEXUpFwMr/Untitled?m=auto&t=vS3BG1hW5fKiAZc2-1" class="flex-1 text-center bg-green-600 py-2 rounded-lg text-xs font-bold hover:bg-green-700 transition">Figma</a>
+            <a href="https://www.figma.com/design/xE1gFGZwygv50vEXUpFwMr/Untitled?m=auto&t=vS3BG1hW5fKiAZc2-1" class="flex-1 text-center border border-gray-700 py-2 rounded-lg text-xs font-bold hover:bg-gray-800 transition text-gray-300">Details</a>
+        </div>
+    </div>
+</div>
+
+
+    <footer class="bg-black border-t border-gray-800 py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-gray-400">&copy; 2026 Aisyah Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Filter Logic
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const cards = document.querySelectorAll('.project-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => {
+                    b.classList.remove('bg-blue-600', 'text-white');
+                    b.classList.add('border-gray-700');
+                });
+                btn.classList.add('bg-blue-600', 'text-white');
+                
+                const filter = btn.getAttribute('data-filter');
+                cards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

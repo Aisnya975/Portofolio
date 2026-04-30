@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Generator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <style>
+        @media print {
+            .no-print { display: none !important; }
+            body { background: white !important; }
+        }
+        
+        .cv-content {
+            background: white;
+            color: black;
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 20mm;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 py-8">
+    <!-- Control Panel -->
+    <div class="container mx-auto px-6 mb-8 no-print">
+        <div class="bg-gray-800 rounded-lg p-6 max-w-4xl mx-auto">
+            <h1 class="text-white text-2xl font-bold mb-4">CV Generator - Edit & Download</h1>
+            <div class="flex gap-4">
+                <button onclick="downloadPDF()" class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold transition">
+                    <i class="fas fa-download mr-2"></i>Download PDF
+                </button>
+                <button onclick="printCV()" class="bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-lg font-semibold transition">
+                    <i class="fas fa-print mr-2"></i>Print CV
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CV Content -->
+    <div id="cv-content" class="cv-content shadow-2xl">
+        <!-- Header -->
+        <div class="border-b-4 border-blue-600 pb-6 mb-6">
+            <div class="flex items-start gap-6">
+                <div class="w-32 h-32 bg-gray-200 rounded-lg overflow-hidden flex-shrink-0">
+                    <img src="profile.jpg" alt="Profile" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="w-full h-full flex items-center justify-center text-gray-400 text-4xl" style="display:none;">
+                        <i class="fas fa-user"></i>
+                    </div>
+                </div>
+                <div class="flex-1">
+                    <h1 class="text-4xl font-bold text-gray-900 mb-2">NAMA LENGKAP ANDA</h1>
+                    <h2 class="text-xl text-blue-600 font-semibold mb-4">Full Stack Developer</h2>
+                    <div class="grid grid-cols-2 gap-2 text-sm text-gray-700">
+                        <div><i class="fas fa-envelope text-blue-600 w-5"></i> email@example.com</div>
+                        <div><i class="fas fa-phone text-blue-600 w-5"></i> +62 xxx xxxx xxxx</div>
+                        <div><i class="fas fa-map-marker-alt text-blue-600 w-5"></i> Jakarta, Indonesia</div>
+                        <div><i class="fab fa-linkedin text-blue-600 w-5"></i> linkedin.com/in/username</div>
+                        <div><i class="fab fa-github text-blue-600 w-5"></i> github.com/username</div>
+                        <div><i class="fas fa-globe text-blue-600 w-5"></i> portfolio-website.com</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Professional Summary -->
+        <div class="mb-6">
+            <h3 class="text-2xl font-bold text-gray-900 mb-3 border-l-4 border-blue-600 pl-3">PROFIL PROFESIONAL</h3>
+            <p class="text-gray-700 leading-relaxed">
+                Seorang Full Stack Developer dengan 3+ tahun pengalaman dalam pengembangan aplikasi web dan mobile. 
+                Berpengalaman dalam JavaScript, React, Node.js, dan berbagai teknologi modern. Passionate dalam menciptakan 
+                solusi digital yang inovatif, user-friendly, dan scalable. Memiliki kemampuan problem-solving yang kuat 
+                dan dapat bekerja baik secara individu maupun dalam tim.
+            </p>
+        </div>
+
+        <!-- Skills -->
+        <div class="mb-6">
+            <h3 class="text-2xl font-bold text-gray-900 mb-3 border-l-4 border-blue-600 pl-3">KEAHLIAN TEKNIS</h3>
+            <div class="grid grid-cols-2 gap-3">
+                <div>
+                    <h4 class="font-semibold text-gray-800 mb-2">Frontend:</h4>
+                    <p class="text-sm text-gray-700">HTML5, CSS3, JavaScript, React, Vue.js, Tailwind CSS, Bootstrap</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-gray-800 mb-2">Backend:</h4>
+                    <p class="text-sm text-gray-700">Node.js, Express, PHP, Laravel, Python, Django</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-gray-800 mb-2">Database:</h4>
+                    <p class="text-sm text-gray-700">MySQL, PostgreSQL, MongoDB, Firebase</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-gray-800 mb-2">Tools & Others:</h4>
+                    <p class="text-sm text-gray-700">Git, Docker, AWS, CI/CD, REST API, GraphQL</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Experience -->
+        <div class="mb-6">
+            <h3 class="text-2xl font-bold text-gray-900 mb-3 border-l-4 border-blue-600 pl-3">PENGALAMAN KERJA</h3>
+            
+            <div class="mb-4">
+                <div class="flex justify-between items-start mb-2">
+                    <div>
+                        <h4 class="font-bold text-gray-900">Full Stack Developer</h4>
+                        <p class="text-blue-600 font-semibold">PT. Example Technology</p>
+                    </div>
+                    <span class="text-sm text-gray-600">Jan 2023 - Sekarang</span>
+                </div>
+                <ul class="list-disc list-inside text-sm text-gray-700 space-y-1 ml-2">
+                    <li>Mengembangkan dan maintain aplikasi web menggunakan React dan Node.js</li>
+                    <li>Implementasi RESTful API dan integrasi dengan database MySQL</li>
+                    <li>Kolaborasi dengan tim design untuk implementasi UI/UX yang optimal</li>
+                    <li>Meningkatkan performa aplikasi hingga 40% melalui optimasi code</li>
+                </ul>
+            </div>
+
+            <div class="mb-4">
+                <div class="flex justify-between items-start mb-2">
+                    <div>
+                        <h4 class="font-bold text-gray-900">Frontend Developer</h4>
+                        <p class="text-blue-600 font-semibold">Freelance</p>
+                    </div>
+                    <span class="text-sm text-gray-600">Mar 2021 - Des 2022</span>
+                </div>
+                <ul class="list-disc list-inside text-sm text-gray-700 space-y-1 ml-2">
+                    <li>Menyelesaikan 15+ project web development untuk klien lokal dan internasional</li>
+                    <li>Membuat responsive website dengan HTML, CSS, JavaScript, dan React</li>
+                    <li>Berkomunikasi langsung dengan klien untuk requirement gathering</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Education -->
+        <div class="mb-6">
+            <h3 class="text-2xl font-bold text-gray-900 mb-3 border-l-4 border-blue-600 pl-3">PENDIDIKAN</h3>
+            <div class="flex justify-between items-start">
+                <div>
+                    <h4 class="font-bold text-gray-900">Sarjana Teknik Informatika</h4>
+                    <p class="text-blue-600 font-semibold">Universitas Example</p>
+                    <p class="text-sm text-gray-700">IPK: 3.75 / 4.00</p>
+                </div>
+                <span class="text-sm text-gray-600">2019 - 2023</span>
+            </div>
+        </div>
+
+        <!-- Certifications -->
+        <div class="mb-6">
+            <h3 class="text-2xl font-bold text-gray-900 mb-3 border-l-4 border-blue-600 pl-3">SERTIFIKASI</h3>
+            <div class="grid grid-cols-2 gap-2 text-sm text-gray-700">
+                <div>• AWS Certified Developer - Associate (2024)</div>
+                <div>• Google Cloud Professional (2024)</div>
+                <div>• React Advanced Developer - Meta (2023)</div>
+                <div>• Full Stack Web Development - Udemy (2023)</div>
+            </div>
+        </div>
+
+        <!-- Projects -->
+        <div class="mb-6">
+            <h3 class="text-2xl font-bold text-gray-900 mb-3 border-l-4 border-blue-600 pl-3">PROYEK UNGGULAN</h3>
+            
+            <div class="mb-3">
+                <h4 class="font-bold text-gray-900">E-Commerce Platform</h4>
+                <p class="text-sm text-gray-700 mb-1">Platform e-commerce lengkap dengan payment gateway dan admin dashboard</p>
+                <p class="text-xs text-blue-600">Tech: React, Node.js, MongoDB, Stripe API</p>
+            </div>
+
+            <div class="mb-3">
+                <h4 class="font-bold text-gray-900">Social Media App</h4>
+                <p class="text-sm text-gray-700 mb-1">Aplikasi mobile social media dengan real-time chat dan stories</p>
+                <p class="text-xs text-blue-600">Tech: React Native, Firebase, Redux</p>
+            </div>
+        </div>
+
+        <!-- Languages -->
+        <div>
+            <h3 class="text-2xl font-bold text-gray-900 mb-3 border-l-4 border-blue-600 pl-3">BAHASA</h3>
+            <div class="grid grid-cols-3 gap-2 text-sm text-gray-700">
+                <div><strong>Indonesia:</strong> Native</div>
+                <div><strong>Inggris:</strong> Professional</div>
+                <div><strong>Mandarin:</strong> Basic</div>
+            </div>
+        </div>
+    </div>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        function downloadPDF() {
+            const element = document.getElementById('cv-content');
+            const opt = {
+                margin: 0,
+                filename: 'CV_NamaAnda.pdf',
+                image: { type: 'jpeg', quality: 0.98 },
+                html2canvas: { scale: 2, useCORS: true },
+                jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }
+            };
+            
+            html2pdf().set(opt).from(element).save();
+        }
+
+        function printCV() {
+            window.print();
+        }
+
+        // Edit mode (optional)
+        document.addEventListener('dblclick', function(e) {
+            if (e.target.closest('.cv-content') && !e.target.closest('img')) {
+                if (e.target.contentEditable !== 'true') {
+                    e.target.contentEditable = 'true';
+                    e.target.style.outline = '2px solid blue';
+                    e.target.focus();
+                }
+            }
+        });
+
+        document.addEventListener('blur', function(e) {
+            if (e.target.contentEditable === 'true') {
+                e.target.contentEditable = 'false';
+                e.target.style.outline = 'none';
+            }
+        }, true);
+    </script>
+</body>
+</html>

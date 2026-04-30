@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Aisyah Azzahrah</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @keyframes particle {
+            0%, 100% { transform: translateY(0); opacity: 0.5; }
+            50% { transform: translateY(-20px); opacity: 1; }
+        }
+        .animate-particle { animation: particle 3s ease-in-out infinite; }
+        .text-gradient { @apply bg-gradient-to-r from-blue-500 to-purple-600 bg-clip-text text-transparent; }
+    </style>
+</head>
+<body class="bg-black text-white selection:bg-purple-500/30">
+
+    <nav class="fixed w-full z-50 bg-black/80 backdrop-blur-md border-b border-gray-800">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="text-2xl font-bold bg-gradient-to-r from-blue-500 to-purple-600 bg-clip-text text-transparent">
+                    AsyZZra
+                </a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-blue-500 border-b-2 border-blue-500 pb-1">Home</a>
+                    <a href="about.html" class="hover:text-blue-400 transition">About</a>
+                    <a href="projects.html" class="hover:text-blue-400 transition">Projects</a>
+                    <a href="certificates.html" class="hover:text-blue-400 transition">Certificates</a>
+                    <a href="contact.html" class="hover:text-blue-400 transition">Contact</a>
+                </div>
+                <button id="menuBtn" class="md:hidden text-gray-400 hover:text-white">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
+        <div class="absolute inset-0 bg-gradient-to-br from-blue-900/20 via-purple-900/20 to-black"></div>
+        
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <div class="inline-block mb-8">
+                <div class="w-32 h-32 md:w-40 md:h-40 rounded-full bg-gradient-to-br from-blue-500 to-purple-600 p-1">
+                    <div class="w-full h-full rounded-full bg-black flex items-center justify-center overflow-hidden">
+                        <img src="profile.png" alt="Profile" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <i class="fas fa-user text-5xl text-gray-600" style="display:none;"></i>
+                    </div>
+                </div>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6">
+                Hello, I'm <span class="bg-gradient-to-r from-blue-500 to-purple-600 bg-clip-text text-transparent">Aisyah Azzahrah</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-400 mb-10 max-w-2xl mx-auto">
+                Building innovative and functional digital solutions through Informatics Engineering and Creative Design.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#about" class="px-8 py-3 bg-gradient-to-r from-blue-600 to-purple-600 rounded-full font-semibold hover:scale-105 transition-transform">
+                    About Me <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                </a>
+                <a href="projects.html" class="px-8 py-3 border border-gray-700 rounded-full font-semibold hover:bg-white/10 transition">
+                    View Projects
+                </a>
+            </div>
+
+            <div class="flex justify-center gap-6 mt-12">
+                <a href="#" class="text-gray-400 hover:text-blue-500 text-2xl transition"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="text-gray-400 hover:text-purple-500 text-2xl transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-gray-400 hover:text-white text-2xl transition"><i class="fab fa-github"></i></a>
+                <a href="#" class="text-gray-400 hover:text-blue-400 text-2xl transition"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 relative bg-black">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row gap-16 items-center">
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="relative group">
+                        <div class="w-72 h-72 md:w-96 md:h-96 rounded-3xl bg-gradient-to-br from-blue-500 to-purple-600 p-1 rotate-3 group-hover:rotate-0 transition-transform duration-500">
+                            <div class="w-full h-full rounded-3xl bg-gray-900 overflow-hidden">
+                                <img src="profile.png" alt="About" class="w-full h-full object-cover" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-circle text-9xl text-gray-800 flex items-center justify-center h-full\'></i>';">
+                            </div>
+                        </div>
+                        <div class="absolute -bottom-6 -right-6 bg-gradient-to-br from-blue-500 to-purple-600 rounded-2xl p-5 shadow-xl">
+                            <i class="fas fa-laptop-code text-3xl"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="md:w-1/2 space-y-6">
+                    <h2 class="text-4xl font-bold">About <span class="bg-gradient-to-r from-blue-500 to-purple-600 bg-clip-text text-transparent">Me</span></h2>
+                    <p class="text-gray-400 leading-relaxed text-lg">
+                        I am an Informatics Engineering student at the University of Bengkulu. My journey in tech is driven by a passion for solving problems through code and creating aesthetically pleasing user experiences.
+                    </p>
+                    <div class="grid grid-cols-1 gap-4 text-gray-300">
+                        <div class="flex items-center gap-3"><i class="fas fa-map-marker-alt text-blue-500"></i> Bengkulu, Indonesia</div>
+                        <div class="flex items-center gap-3"><i class="fas fa-envelope text-purple-500"></i> aisyahazzahrah917@gmail.com</div>
+                    </div>
+                    <div class="flex gap-4 pt-6">
+                        <a href="contact.html" class="px-6 py-2 bg-blue-600/20 border border-blue-500/50 rounded-lg hover:bg-blue-600/40 transition">Contact Me</a>
+                        <a href="cv.pdf" class="px-6 py-2 bg-purple-600/20 border border-purple-500/50 rounded-lg hover:bg-purple-600/40 transition">Download CV</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-gray-900/30">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16">
+                Technical <span class="bg-gradient-to-r from-blue-500 to-purple-600 bg-clip-text text-transparent">Skills</span>
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-x-12 gap-y-8 max-w-5xl mx-auto">
+                <div class="space-y-2 group">
+                    <div class="flex justify-between font-medium group-hover:text-blue-400 transition">
+                        <span><i class="fab fa-html5 text-orange-500 mr-2"></i> HTML / CSS</span>
+                        <span class="text-gray-400">90%</span>
+                    </div>
+                    <div class="w-full bg-gray-800 rounded-full h-2.5 overflow-hidden">
+                        <div class="bg-gradient-to-r from-blue-500 to-purple-600 h-full rounded-full transition-all duration-1000" style="width: 90%"></div>
+                    </div>
+                </div>
+
+                <div class="space-y-2 group">
+                    <div class="flex justify-between font-medium group-hover:text-yellow-400 transition">
+                        <span><i class="fab fa-js text-yellow-500 mr-2"></i> JavaScript</span>
+                        <span class="text-gray-400">85%</span>
+                    </div>
+                    <div class="w-full bg-gray-800 rounded-full h-2.5 overflow-hidden">
+                        <div class="bg-gradient-to-r from-blue-500 to-purple-600 h-full rounded-full transition-all duration-1000" style="width: 85%"></div>
+                    </div>
+                </div>
+
+                <div class="space-y-2 group">
+                    <div class="flex justify-between font-medium group-hover:text-blue-300 transition">
+                        <span><i class="fab fa-react text-blue-400 mr-2"></i> React</span>
+                        <span class="text-gray-400">80%</span>
+                    </div>
+                    <div class="w-full bg-gray-800 rounded-full h-2.5 overflow-hidden">
+                        <div class="bg-gradient-to-r from-blue-500 to-purple-600 h-full rounded-full transition-all duration-1000" style="width: 80%"></div>
+                    </div>
+                </div>
+
+                <div class="space-y-2 group">
+                    <div class="flex justify-between font-medium group-hover:text-green-400 transition">
+                        <span><i class="fab fa-node-js text-green-500 mr-2"></i> Node.js</span>
+                        <span class="text-gray-400">75%</span>
+                    </div>
+                    <div class="w-full bg-gray-800 rounded-full h-2.5 overflow-hidden">
+                        <div class="bg-gradient-to-r from-blue-500 to-purple-600 h-full rounded-full transition-all duration-1000" style="width: 75%"></div>
+                    </div>
+                </div>
+
+                <div class="space-y-2 group">
+                    <div class="flex justify-between font-medium group-hover:text-blue-500 transition">
+                        <span><i class="fab fa-python text-blue-500 mr-2"></i> Python</span>
+                        <span class="text-gray-400">70%</span>
+                    </div>
+                    <div class="w-full bg-gray-800 rounded-full h-2.5 overflow-hidden">
+                        <div class="bg-gradient-to-r from-blue-500 to-purple-600 h-full rounded-full transition-all duration-1000" style="width: 70%"></div>
+                    </div>
+                </div>
+
+                <div class="space-y-2 group">
+                    <div class="flex justify-between font-medium group-hover:text-purple-400 transition">
+                        <span><i class="fas fa-database text-purple-500 mr-2"></i> Database</span>
+                        <span class="text-gray-400">78%</span>
+                    </div>
+                    <div class="w-full bg-gray-800 rounded-full h-2.5 overflow-hidden">
+                        <div class="bg-gradient-to-r from-blue-500 to-purple-600 h-full rounded-full transition-all duration-1000" style="width: 78%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-black">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16">
+                Education & <span class="bg-gradient-to-r from-blue-500 to-purple-600 bg-clip-text text-transparent">Experience</span>
+            </h2>
+
+            <div class="max-w-4xl mx-auto relative border-l-2 border-gray-800 ml-4 md:ml-auto">
+                <div class="mb-12 ml-8 relative">
+                    <div class="absolute -left-[41px] top-0 w-5 h-5 rounded-full bg-gradient-to-r from-blue-500 to-purple-600 shadow-[0_0_15px_rgba(59,130,246,0.5)]"></div>
+                    <div class="bg-gray-900/50 border border-gray-800 p-6 rounded-2xl hover:border-blue-500/50 transition-all duration-300">
+                        <span class="text-sm font-semibold text-blue-400 uppercase tracking-wider">2024 - Present</span>
+                        <h3 class="text-2xl font-bold mt-2">Informatics Engineering</h3>
+                        <p class="text-purple-400 font-medium">Bengkulu University</p>
+                        <p class="text-gray-400 mt-3 leading-relaxed">
+                            Focusing on Software Engineering, Web Development, and Artificial Intelligence. Active in student organizations and various technical projects.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mb-8 ml-8 relative">
+                    <div class="absolute -left-[41px] top-0 w-5 h-5 rounded-full bg-gray-800 border-4 border-black"></div>
+                    <div class="bg-gray-900/30 border border-gray-800 p-6 rounded-2xl opacity-80 hover:opacity-100 transition-all">
+                        <span class="text-sm font-semibold text-gray-500 uppercase tracking-wider">Previous Education</span>
+                        <h3 class="text-xl font-bold mt-2">Vocational High School</h3>
+                        <p class="text-gray-400 mt-1">Office Management Specialization</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 border-y border-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-8 text-center">
+                <div>
+                    <h3 class="text-4xl font-bold text-blue-500 mb-2">8</h3>
+                    <p class="text-gray-400 uppercase text-sm tracking-widest">Projects</p>
+                </div>
+                <div>
+                    <h3 class="text-4xl font-bold text-purple-500 mb-2">17+</h3>
+                    <p class="text-gray-400 uppercase text-sm tracking-widest">Certificates</p>
+                </div>
+                <div class="col-span-2 md:col-span-1">
+                    <h3 class="text-4xl font-bold text-pink-500 mb-2">2+</h3>
+                    <p class="text-gray-400 uppercase text-sm tracking-widest">Experience Years</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-gray-900 text-center">
+        <div class="container mx-auto px-6">
+            <p class="text-gray-500 mb-4">&copy; 2026 Aisyah Azzahrah.</p>
+            <div class="flex justify-center gap-4">
+                <div class="w-8 h-8 rounded-full bg-blue-500/10 flex items-center justify-center"><i class="fab fa-react text-blue-400 text-sm"></i></div>
+                <div class="w-8 h-8 rounded-full bg-purple-500/10 flex items-center justify-center"><i class="fab fa-node-js text-purple-400 text-sm"></i></div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Menu toggle sederhana
+        const menuBtn = document.getElementById('menuBtn');
+        // Tambahkan logic menu mobile di sini jika diperlukan
+    </script>
+</body>
+</html>
